@@ -34,22 +34,11 @@ It serves as a personal brand hub and an interactive CV.
 ---
 
 ## 📂 Project Structure
-## My-Portfolio-Website/
-│── index.html # Main portfolio homepage
-│── style.css # Custom stylesheet for design and layout
-│── README.md # Project documentation
-│
-├── /images # Profile picture, project thumbnails, icons
-│ └── your-photo.jpg
-│
-├── /scripts # JavaScript files (e.g., form handling, interactivity)
-│ └── main.js
-│
-├── /projects # (Optional) Extra project pages or case studies
-│ └── ai-project.html
-│ └── design-project.html
-│
-└── /assets # Fonts, additional CSS, or external resource.
+## Portfolio/
+│── index.html
+│── style.css
+│── /images
+│── /scripts
 ---
 
 ## ✨ Future Improvements
